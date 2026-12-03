@@ -30,7 +30,7 @@
 .review li { display: flex; flex-direction: column; gap: .375rem; padding: .625rem .875rem; border-radius: .875rem; }
 .review li > div { display: flex; justify-content: space-between; align-items: baseline; font-size: .9375rem; }
 .count { color: var(--dim); font-size: .8125rem; }
-.rule { align-self: center; max-width: 100%; overflow-x: auto; overflow-y: hidden; color: var(--accent-soft); }
+.rule { align-self: stretch; max-width: 100%; overflow-x: auto; overflow-y: hidden; padding-bottom: .375rem; color: var(--accent-soft); text-align: center; }
 
 .spacer { flex: 1; }
 .actions { display: flex; flex-direction: column; gap: .625rem; }
