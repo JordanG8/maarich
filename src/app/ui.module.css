@@ -1,0 +1,67 @@
+/* One phone-width column; the shared buttons. */
+.screen {
+  width: min(100%, var(--column));
+  min-height: 100svh;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  padding: max(1.25rem, env(safe-area-inset-top)) 1.5rem max(1.75rem, env(safe-area-inset-bottom));
+}
+.iconButton {
+  width: 2.75rem;
+  height: 2.75rem;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--dim);
+  transition: color 150ms var(--ease), border-color 150ms var(--ease);
+}
+.iconButton:hover { color: var(--ink); border-color: var(--faint); }
+.primary, .outline {
+  width: 100%;
+  min-height: 3.625rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .625rem;
+  padding: .5rem 1rem;
+  border-radius: 999px;
+  font-size: 1.1875rem;
+  font-weight: 800;
+  text-align: center;
+  transition: background 150ms var(--ease), border-color 150ms var(--ease), transform 120ms var(--ease);
+}
+.primary { border: 0; background: var(--accent); color: var(--accent-ink); }
+.primary:hover { background: var(--accent-soft); }
+.primary:active, .outline:active { transform: scale(.98); }
+.outline { min-height: 3rem; border: 1px solid var(--line); background: none; color: var(--ink); font-size: 1.0625rem; font-weight: 600; }
+.outline:hover { border-color: var(--faint); }
+.quiet {
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  padding: 0 1rem;
+  border: 0;
+  background: none;
+  color: var(--dim);
+  font-size: .9375rem;
+  font-weight: 600;
+  transition: color 150ms var(--ease);
+}
+.quiet:hover { color: var(--ink); }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+}
+.label { color: var(--dim); font-size: .9375rem; font-weight: 600; }
+@media (prefers-reduced-motion: reduce) {
+  .iconButton, .primary, .outline, .quiet { transition: none; }
+}

@@ -1,0 +1,18 @@
+.dialog {
+  width: min(calc(100% - 2rem), 26rem);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--surface);
+  color: var(--ink);
+}
+.dialog::backdrop { background: rgba(0, 0, 0, .6); }
+.sheet { display: flex; flex-direction: column; gap: .25rem; padding: 1rem 1.25rem 1.25rem; }
+.head { display: flex; justify-content: space-between; align-items: center; margin-bottom: .5rem; }
+.head h2 { font-size: 1.25rem; font-weight: 800; }
+.row { min-height: 3.25rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); font-weight: 600; }
+.row input { width: 2.75rem; height: 1.5rem; accent-color: var(--accent); }
+.reset { display: flex; flex-direction: column; align-items: flex-start; gap: .5rem; padding-top: .75rem; color: var(--soft); font-size: .9375rem; }
+.confirm { display: flex; gap: .5rem; }
+.danger { min-height: 2.75rem; padding: 0 1.25rem; border: 0; border-radius: 999px; background: var(--wrong); color: #1d0d08; font-weight: 800; }
+.about { margin-top: .75rem; color: var(--dim); font-size: .8125rem; line-height: 1.5; }
